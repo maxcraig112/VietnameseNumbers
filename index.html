@@ -67,14 +67,14 @@
   <!-- Size chips -->
   <div class="panel w-full">
     <div class="panel-label">Number Size</div>
-    <div class="flex flex-wrap gap-2">
+    <div class="flex gap-2 overflow-x-auto pb-1">
       <template x-for="s in sizes" :key="s.n">
         <button @click="toggleSize(s.n)"
                 :class="hasSize(s.n)
-                  ? 'border-vred bg-vred-light text-vred'
+                  ? 'border-red-600 bg-red-50 text-red-600'
                   : 'border-stone-200 text-stone-400 hover:border-stone-300'"
-                class="px-4 py-1.5 rounded-full border-2 text-sm font-semibold transition-all"
-                x-text="s.label">
+                class="px-4 py-1.5 rounded-full border-2 text-sm font-semibold transition-all whitespace-nowrap">
+          <span x-text="s.label"></span><span class="text-xs font-normal opacity-60 ml-1" x-text="'· ' + s.range"></span>
         </button>
       </template>
     </div>
@@ -120,7 +120,7 @@
 
   <!-- Next button -->
   <button @click="next()"
-          class="w-full bg-vred hover:bg-vred-dark text-white font-bold py-3.5 rounded-2xl
+          class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3.5 rounded-2xl
                  text-base transition-all hover:-translate-y-0.5 hover:shadow-lg
                  active:translate-y-0 active:shadow-none">
     Next Number →

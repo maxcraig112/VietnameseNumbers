@@ -55,10 +55,10 @@ document.addEventListener('alpine:init', () => {
     sizeError: false,
 
     sizes: [
-      { n: 1, label: '1 digit · 0–9' },
-      { n: 2, label: '2 digits · 10–99' },
-      { n: 3, label: '3 digits · 100–999' },
-      { n: 4, label: '4 digits · 1,000–9,999' },
+      { n: 1, label: '1 digit',  range: '0–9' },
+      { n: 2, label: '2 digits', range: '10–99' },
+      { n: 3, label: '3 digits', range: '100–999' },
+      { n: 4, label: '4 digits', range: '1k–9k' },
     ],
 
     // ── computed ────────────────────────────────────────────────────────────
