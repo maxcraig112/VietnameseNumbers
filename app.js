@@ -29,7 +29,7 @@ function toVietnamese(n) {
   if (n < 1000)  return threeDigits(n);
   // 1 000–9 999
   const thou = Math.floor(n / 1000), rem = n % 1000;
-  let s = ONES[thou] + ' nghìn';
+  let s = ONES[thou] + ' ngàn';
   if (rem === 0) return s;
   if (rem < 100) {
     s += ' không trăm';
