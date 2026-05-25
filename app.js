@@ -19,7 +19,7 @@ function threeDigits(n) {
   const hun = Math.floor(n / 100), rem = n % 100;
   let s = ONES[hun] + ' trăm';
   if (rem === 0)   return s;
-  if (rem < 10)    return s + ' linh ' + ONES[rem];
+  if (rem < 10)    return s + ' lẻ ' + ONES[rem];
   return s + ' ' + twoDigits(rem);
 }
 
@@ -33,7 +33,7 @@ function toVietnamese(n) {
   if (rem === 0) return s;
   if (rem < 100) {
     s += ' không trăm';
-    s += rem < 10 ? ' linh ' + ONES[rem] : ' ' + twoDigits(rem);
+    s += rem < 10 ? ' lẻ ' + ONES[rem] : ' ' + twoDigits(rem);
   } else {
     s += ' ' + threeDigits(rem);
   }
